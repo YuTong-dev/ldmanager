@@ -1,0 +1,5147 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    " and ": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " 和 "
+          }
+        }
+      }
+    },
+    "%@ (launchctl %@ exited %lld: %@)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（launchctl %@ 退出码 %lld：%@）"
+          }
+        }
+      }
+    },
+    "%@ Nothing else starts it, so it runs only when something starts it, such as Run Now.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@也没有其他条件会启动它，因此只会在被启动时运行，例如“立即运行”。"
+          }
+        }
+      }
+    },
+    "%@ and day %lld in %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%3$@的%1$@和 %2$lld 日"
+          }
+        }
+      }
+    },
+    "%@ and on day %lld of each month": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@和每月 %lld 日"
+          }
+        }
+      }
+    },
+    "%@ and reloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@并重新加载"
+          }
+        }
+      }
+    },
+    "%@ and reloaded · running as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@并重新加载 · 正在以 PID %lld 运行"
+          }
+        }
+      }
+    },
+    "%@ at %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@"
+          }
+        }
+      }
+    },
+    "%@ came from a download and hasn’t been approved. macOS holds such a program before it starts: launchd shows it as running with a PID, but it never actually runs, and a “not opened” dialog may appear. Remove the flag if you trust it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 来自下载且尚未获批准。macOS 会在启动前拦截此类程序：launchd 会显示它正在运行并带有 PID，但它实际从未运行，且可能弹出“未打开”对话框。如果信任它，可移除该标志。"
+          }
+        }
+      }
+    },
+    "%@ carries a hard quarantine flag, so macOS refuses to start it (exit 78).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 带有硬性隔离标志，因此 macOS 拒绝启动（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ deleted while running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 在运行时被删除"
+          }
+        }
+      }
+    },
+    "%@ doesn’t start with /, so launchd ignores it and changes there never start the job.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 不以 / 开头，因此 launchd 会忽略它，该路径的更改不会启动任务。"
+          }
+        }
+      }
+    },
+    "%@ doesn’t start with /, so launchd ignores it and changes there never start the job. Nothing else starts it either, so it never runs by itself.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 不以 / 开头，因此 launchd 会忽略它，该路径的更改不会启动任务。也没有其他启动方式，因此它不会自行运行。"
+          }
+        }
+      }
+    },
+    "%@ every hour at :%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 每小时 :%@"
+          }
+        }
+      }
+    },
+    "%@ every minute": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 每分钟"
+          }
+        }
+      }
+    },
+    "%@ every minute of %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@ 每分钟"
+          }
+        }
+      }
+    },
+    "%@ exists but doesn’t have execute permission, so every start fails with exit 78.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 存在，但没有执行权限，因此每次启动都会失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ in %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@的%1$@"
+          }
+        }
+      }
+    },
+    "%@ is %@, not true or false, so launchd ignores it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 的值为%@，不是 true 或 false，因此 launchd 会忽略它。"
+          }
+        }
+      }
+    },
+    "%@ is a file, not a folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是文件，不是文件夹"
+          }
+        }
+      }
+    },
+    "%@ is a folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是文件夹"
+          }
+        }
+      }
+    },
+    "%@ is a folder, not a program, so every start fails with exit 78.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是文件夹，不是程序，因此每次启动都会失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ is an Apple job on the read-only system volume.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是只读系统宗卷上的 Apple 任务。"
+          }
+        }
+      }
+    },
+    "%@ is read-only for %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 对 %@ 只读"
+          }
+        }
+      }
+    },
+    "%@ is read-only for you": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 对你只读"
+          }
+        }
+      }
+    },
+    "%@ isn’t writable by %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 对 %@ 不可写"
+          }
+        }
+      }
+    },
+    "%@ isn’t writable by you": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 对你不可写"
+          }
+        }
+      }
+    },
+    "%@ launchd skips it at login without telling you; only the system log records it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ launchd 会在登录时跳过它且不提示，只有系统日志会记录。"
+          }
+        }
+      }
+    },
+    "%@ no longer exists, but the running process still writes to the old, deleted file, so its output is lost until it restarts. launchd creates the folder and file again at the next start.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 已不存在，但正在运行的进程仍在写入已删除的旧文件，因此在重新启动前，输出都会丢失。launchd 会在下次启动时重新创建该文件夹和文件。"
+          }
+        }
+      }
+    },
+    "%@ or log in again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@或重新登录"
+          }
+        }
+      }
+    },
+    "%@ or restart the Mac": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@或重新启动 Mac"
+          }
+        }
+      }
+    },
+    "%@ or the next login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 或下次登录"
+          }
+        }
+      }
+    },
+    "%@ or the next restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 或下次重新启动"
+          }
+        }
+      }
+    },
+    "%@ runs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已运行 %@ 次"
+          }
+        }
+      }
+    },
+    "%@ runs %@ through env, which searches only the job’s PATH (%@), not your shell’s, and %@ isn’t there, so every run exits 127. The #! line also ends in a carriage return (Windows line endings), which env treats as part of the name. Use the full path on the #! line, or set PATH in the job’s EnvironmentVariables.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 通过 env 运行 %@，但 env 只搜索任务的 PATH（%@），不搜索 shell 的 PATH，且 %@ 不在其中，因此每次运行都会失败（退出码 127）。此外，#! 行以回车符（Windows 换行符）结尾，env 会将其视为名称的一部分。在 #! 行使用完整路径，或在任务的 EnvironmentVariables 中设置 PATH。"
+          }
+        }
+      }
+    },
+    "%@ runs %@ through env, which searches only the job’s PATH (%@), not your shell’s, and %@ isn’t there, so every run exits 127. Use the full path on the #! line, or set PATH in the job’s EnvironmentVariables.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 通过 env 运行 %@，但 env 只搜索任务的 PATH（%@），不搜索 shell 的 PATH，且 %@ 不在其中，因此每次运行都会失败（退出码 127）。在 #! 行使用完整路径，或在任务的 EnvironmentVariables 中设置 PATH。"
+          }
+        }
+      }
+    },
+    "%@ s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 秒"
+          }
+        }
+      }
+    },
+    "%@ starts with #!%@, which doesn’t exist, so every start fails with exit 78.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 以 #!%@ 开头，但该路径不存在，因此每次启动都会失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ starts with #!%@, which is a folder, so every start fails with exit 78.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 以 #!%@ 开头，但该路径是文件夹，因此每次启动都会失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ starts with #!%@, which is a script too. macOS doesn’t run an interpreter that is a script, so the job’s script runs under /bin/sh instead.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 以 #!%@ 开头，而该解释器本身也是脚本。macOS 不会运行脚本形式的解释器，因此任务的脚本会改用 /bin/sh 运行。"
+          }
+        }
+      }
+    },
+    "%@ starts with #!%@, which is not executable, so every start fails with exit 78.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 以 #!%@ 开头，但该解释器不可执行，因此每次启动都会失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "%@ · %@ restarts": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 重新启动 %@ 次"
+          }
+        }
+      }
+    },
+    "%@ · exited %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 已退出（%@）"
+          }
+        }
+      }
+    },
+    "%@ · launchd starts it again: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · launchd 会再次启动它：%@"
+          }
+        }
+      }
+    },
+    "%@ · log unchanged": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 日志未变化"
+          }
+        }
+      }
+    },
+    "%@ · not reloaded because it’s turned off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 因已关闭而未重新加载"
+          }
+        }
+      }
+    },
+    "%@ · stays stopped until %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 保持停止，直到%@"
+          }
+        }
+      }
+    },
+    "%@ · the old copy (PID %lld) didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 旧实例（PID %lld）未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "%@ · the old copy didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 旧实例未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "%@ · wrote to its log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 已写入日志"
+          }
+        }
+      }
+    },
+    "%@ — Windows line endings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — Windows 换行符"
+          }
+        }
+      }
+    },
+    "%@ — a folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 文件夹"
+          }
+        }
+      }
+    },
+    "%@ — can’t check (no permission)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 无法检查（无权限）"
+          }
+        }
+      }
+    },
+    "%@ — can’t check for user %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 无法以用户 %@ 身份检查"
+          }
+        }
+      }
+    },
+    "%@ — can’t check its interpreter %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 无法检查解释器 %@"
+          }
+        }
+      }
+    },
+    "%@ — interpreter %@ missing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 解释器 %@ 缺失"
+          }
+        }
+      }
+    },
+    "%@ — interpreter %@ not executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 解释器 %@ 不可执行"
+          }
+        }
+      }
+    },
+    "%@ — launchd doesn’t expand ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — launchd 不会展开 ~"
+          }
+        }
+      }
+    },
+    "%@ — not a full path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 不是完整路径"
+          }
+        }
+      }
+    },
+    "%@ — not executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 不可执行"
+          }
+        }
+      }
+    },
+    "%@ — not found": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 未找到"
+          }
+        }
+      }
+    },
+    "%@ — not in launchd’s search path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — 不在 launchd 的搜索路径中"
+          }
+        }
+      }
+    },
+    "%lld s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 秒"
+          }
+        }
+      }
+    },
+    ", ": {
+      "comment": "Separator between KeepAlive conditions",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "、"
+          }
+        }
+      }
+    },
+    "A management profile or system policy disallows it in Background Items, so macOS won’t let it run.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理描述文件或系统策略在“后台项目”中禁止了它，因此 macOS 不会让它运行。"
+          }
+        }
+      }
+    },
+    "A policy blocks it from running in the background": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "策略阻止它在后台运行"
+          }
+        }
+      }
+    },
+    "A watched path is ignored": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有监视路径被忽略"
+          }
+        }
+      }
+    },
+    "Administrator authorization was cancelled.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理员授权已取消。"
+          }
+        }
+      }
+    },
+    "Agent for all users": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有用户的代理"
+          }
+        }
+      }
+    },
+    "All Users’ Agents": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有用户的代理"
+          }
+        }
+      }
+    },
+    "Allowed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已允许"
+          }
+        }
+      }
+    },
+    "Allowed in App Background Activity": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在 App 后台活动中允许"
+          }
+        }
+      }
+    },
+    "Already running as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在运行（PID %lld）"
+          }
+        }
+      }
+    },
+    "Already stopped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
+      }
+    },
+    "Always running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "始终运行"
+          }
+        }
+      }
+    },
+    "An empty path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空路径"
+          }
+        }
+      }
+    },
+    "Anyone in the group “%@” can edit this plist, and launchd runs it as root.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”组中的任何人都可以编辑此 plist，而 launchd 会以 root 身份运行它。"
+          }
+        }
+      }
+    },
+    "Anyone in the group “%@” can edit this plist.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”组中的任何人都可以编辑此 plist。"
+          }
+        }
+      }
+    },
+    "Anyone in the group “everyone” can change this plist, and launchd will run whatever it says as you.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“everyone”组中的任何人都可以修改此 plist，而 launchd 会以你的身份运行其中指定的任何内容。"
+          }
+        }
+      }
+    },
+    "Apple Agents": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 代理"
+          }
+        }
+      }
+    },
+    "Apple Daemons": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 守护进程"
+          }
+        }
+      }
+    },
+    "Apple agent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 代理"
+          }
+        }
+      }
+    },
+    "Apple daemon": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 守护进程"
+          }
+        }
+      }
+    },
+    "April": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4月"
+          }
+        }
+      }
+    },
+    "Arguments don’t rely on ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参数不依赖 ~"
+          }
+        }
+      }
+    },
+    "August": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8月"
+          }
+        }
+      }
+    },
+    "Background-session agent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后台会话代理"
+          }
+        }
+      }
+    },
+    "Blocked by policy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "被策略阻止"
+          }
+        }
+      }
+    },
+    "Bundle-relative program": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包内相对路径程序"
+          }
+        }
+      }
+    },
+    "CPU limit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "超出 CPU 限制"
+          }
+        }
+      }
+    },
+    "Carries macOS’s download flag": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "带有 macOS 下载标志"
+          }
+        }
+      }
+    },
+    "Choose program…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择程序…"
+          }
+        }
+      }
+    },
+    "Clear macOS’s download flag from %@ so launchd accepts it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除 %@ 上的 macOS 下载标志，让 launchd 接受它。"
+          }
+        }
+      }
+    },
+    "Create %@ so launchd can write the log.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建 %@，以便 launchd 写入日志。"
+          }
+        }
+      }
+    },
+    "Create folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建文件夹"
+          }
+        }
+      }
+    },
+    "Daily": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每天"
+          }
+        }
+      }
+    },
+    "December": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12月"
+          }
+        }
+      }
+    },
+    "Didn’t start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未启动"
+          }
+        }
+      }
+    },
+    "Disable job": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停用任务"
+          }
+        }
+      }
+    },
+    "Disabled": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停用"
+          }
+        }
+      }
+    },
+    "Disabled — skipped runtime checks": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停用 — 已跳过运行时检查"
+          }
+        }
+      }
+    },
+    "Disabled, but launchd still lists it after %lld s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停用，但 %lld 秒后 launchd 仍列出此任务"
+          }
+        }
+      }
+    },
+    "Disabled, but launchd still lists it after %lld s · PID %lld hasn’t quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停用，但 %lld 秒后 launchd 仍列出此任务 · PID %lld 尚未退出"
+          }
+        }
+      }
+    },
+    "Downloaded, approved": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已下载，已批准"
+          }
+        }
+      }
+    },
+    "Edit job…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑任务…"
+          }
+        }
+      }
+    },
+    "Empty placeholder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空占位文件"
+          }
+        }
+      }
+    },
+    "Empty placeholder, launchd ignores it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空占位文件，launchd 会忽略它"
+          }
+        }
+      }
+    },
+    "Enabled in launchd": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在 launchd 中启用"
+          }
+        }
+      }
+    },
+    "Every %lld days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每 %lld 天"
+          }
+        }
+      }
+    },
+    "Every %lld hours": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每 %lld 小时"
+          }
+        }
+      }
+    },
+    "Every %lld minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每 %lld 分钟"
+          }
+        }
+      }
+    },
+    "Every %lld seconds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每 %lld 秒"
+          }
+        }
+      }
+    },
+    "Every day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每天"
+          }
+        }
+      }
+    },
+    "Every day in %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@每天"
+          }
+        }
+      }
+    },
+    "Every hour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每小时"
+          }
+        }
+      }
+    },
+    "Every hour at :%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每小时 :%@"
+          }
+        }
+      }
+    },
+    "Every minute": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每分钟"
+          }
+        }
+      }
+    },
+    "Every second": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每秒"
+          }
+        }
+      }
+    },
+    "Exit %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld"
+          }
+        }
+      }
+    },
+    "Exit %lld (%@): %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld（%@）：%@。"
+          }
+        }
+      }
+    },
+    "Exit %lld · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld · %@"
+          }
+        }
+      }
+    },
+    "Exit %lld: a failure code defined by the program.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld：程序自定义的错误代码。"
+          }
+        }
+      }
+    },
+    "Exit %lld: a shell reported its child was killed by %@: %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld：shell 报告其子进程被 %@ 终止：%@。"
+          }
+        }
+      }
+    },
+    "Exit %lld: a shell reported its child was killed by signal %lld.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 %lld：shell 报告其子进程被信号 %lld 终止。"
+          }
+        }
+      }
+    },
+    "Exit 126 · not executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 126 · 不可执行"
+          }
+        }
+      }
+    },
+    "Exit 126: the program exists but couldn’t be executed (permissions or not a binary).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 126：程序存在但无法执行（权限不足或不是二进制文件）。"
+          }
+        }
+      }
+    },
+    "Exit 127 · not found": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 127 · 未找到"
+          }
+        }
+      }
+    },
+    "Exit 127: the shell couldn’t find the command.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 127：shell 找不到该命令。"
+          }
+        }
+      }
+    },
+    "Exit 13: often permission denied when a program passes errno through as its exit status; programs can use it for other meanings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 13：程序把 errno 作为退出状态传出时，通常表示权限被拒绝；程序也可能用它表示其他含义。"
+          }
+        }
+      }
+    },
+    "Exit 1: a general failure reported by the program. Its log usually says why.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 1：程序报告的常规错误。日志通常会说明原因。"
+          }
+        }
+      }
+    },
+    "Exit 255: often used by SSH for its own errors; an exit -1 can also be reported as 255. Programs may use it for other meanings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 255：SSH 常将其用于自身错误；退出码 -1 也可能被报告为 255。程序也可能用它表示其他含义。"
+          }
+        }
+      }
+    },
+    "Exit 2: usually wrong command-line usage.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 2：通常表示命令行用法有误。"
+          }
+        }
+      }
+    },
+    "Exit 77 · no permission": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 77 · 无权限"
+          }
+        }
+      }
+    },
+    "Exit 78 · config error": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码 78 · 配置错误"
+          }
+        }
+      }
+    },
+    "Exited successfully.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已正常退出。"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败"
+          }
+        }
+      }
+    },
+    "February": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2月"
+          }
+        }
+      }
+    },
+    "Fix owner & permissions": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复所有者和权限"
+          }
+        }
+      }
+    },
+    "Force quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "强制退出"
+          }
+        }
+      }
+    },
+    "Force quit · PID %lld killed with SIGKILL": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "强制退出 · PID %lld 已被 SIGKILL 终止"
+          }
+        }
+      }
+    },
+    "Force quitting PID %lld…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在强制退出 PID %lld…"
+          }
+        }
+      }
+    },
+    "Fridays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周五"
+          }
+        }
+      }
+    },
+    "Hard quarantine": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬性隔离标志"
+          }
+        }
+      }
+    },
+    "Has a usable Label": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有可用的 Label"
+          }
+        }
+      }
+    },
+    "Has a way to start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有启动方式"
+          }
+        }
+      }
+    },
+    "Invalid plist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 无效"
+          }
+        }
+      }
+    },
+    "Invalid · no Label key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无效 · 缺少 Label 键"
+          }
+        }
+      }
+    },
+    "Investigate in %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 %@ 中排查。"
+          }
+        }
+      }
+    },
+    "Isn’t loaded · nothing to stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载 · 无需停止"
+          }
+        }
+      }
+    },
+    "Isn’t loaded · nothing to unload": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载 · 无需卸载"
+          }
+        }
+      }
+    },
+    "It has no program to run": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有可运行的程序"
+          }
+        }
+      }
+    },
+    "It isn’t loaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载"
+          }
+        }
+      }
+    },
+    "It only restarts after a crash": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在崩溃后重新启动"
+          }
+        }
+      }
+    },
+    "It only starts when asked": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在请求时启动"
+          }
+        }
+      }
+    },
+    "It only starts when asked, then stays running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在请求时启动，之后保持运行"
+          }
+        }
+      }
+    },
+    "It treats %@ as relative to %@, can’t create or open the log there, and every start fails with exit 78. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 会将 %@ 视为相对于 %@ 的路径，无法在该处创建或打开日志，因此每次启动都会失败（退出码 78）。使用完整路径。"
+          }
+        }
+      }
+    },
+    "It was killed (SIGKILL)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已被终止（SIGKILL）"
+          }
+        }
+      }
+    },
+    "Its %@ runtime is gone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 运行时已不存在"
+          }
+        }
+      }
+    },
+    "Its Label is a %@, not text. launchd needs a Label to load a job, so it refuses this file and skips it at login without saying so.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label 为%@，不是文本。launchd 需要 Label 才能加载任务，因此会拒绝此文件，并在登录时跳过且不提示。"
+          }
+        }
+      }
+    },
+    "Its Label is blank. launchd needs a Label to load a job, so it refuses this file and skips it at login without saying so.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label 为空。launchd 需要 Label 才能加载任务，因此会拒绝此文件，并在登录时跳过且不提示。"
+          }
+        }
+      }
+    },
+    "Its Label is missing. launchd needs a Label to load a job, so it refuses this file and skips it at login without saying so.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少 Label。launchd 需要 Label 才能加载任务，因此会拒绝此文件，并在登录时跳过且不提示。"
+          }
+        }
+      }
+    },
+    "Its LimitLoadToSessionType includes %@, which aren’t session types launchd knows (they’re case-sensitive: Aqua, Background, LoginWindow…).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LimitLoadToSessionType 包含 %@，这些不是 launchd 识别的会话类型（区分大小写：Aqua、Background、LoginWindow…）。"
+          }
+        }
+      }
+    },
+    "Its LimitLoadToSessionType includes %@, which isn’t a session type launchd knows (they’re case-sensitive: Aqua, Background, LoginWindow…).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LimitLoadToSessionType 包含 %@，这不是 launchd 识别的会话类型（区分大小写：Aqua、Background、LoginWindow…）。"
+          }
+        }
+      }
+    },
+    "Its LimitLoadToSessionType is %@, which isn’t a session type launchd knows (they’re case-sensitive: Aqua, Background, LoginWindow…).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LimitLoadToSessionType 为 %@，这不是 launchd 识别的会话类型（区分大小写：Aqua、Background、LoginWindow…）。"
+          }
+        }
+      }
+    },
+    "Its Program isn’t a full path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Program 不是完整路径"
+          }
+        }
+      }
+    },
+    "Its Python interpreter is gone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Python 解释器已不存在"
+          }
+        }
+      }
+    },
+    "Its arguments contain ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参数中包含 ~"
+          }
+        }
+      }
+    },
+    "Its group can change what runs for every user": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所属组可更改所有用户运行的内容"
+          }
+        }
+      }
+    },
+    "Its group can make it run anything as root": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所属组可让它以 root 身份运行任意内容"
+          }
+        }
+      }
+    },
+    "Its last run failed: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次运行失败：%@"
+          }
+        }
+      }
+    },
+    "Its last run was force quit, by a person, a tool, or launchd after a stop that took too long.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次运行被强制退出，可能是由用户、工具，或因停止耗时过长而由 launchd 执行。"
+          }
+        }
+      }
+    },
+    "Its last run was killed by macOS’s memory manager (%@).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次运行被 macOS 内存管理器终止（%@）。"
+          }
+        }
+      }
+    },
+    "Its log goes to a folder named ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志写入名为 ~ 的文件夹"
+          }
+        }
+      }
+    },
+    "Its log path isn’t a full path, so the job can’t start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志路径不是完整路径，任务无法启动"
+          }
+        }
+      }
+    },
+    "Its log path uses ~, so the job can’t start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志路径使用了 ~，任务无法启动"
+          }
+        }
+      }
+    },
+    "Its log was deleted while it’s running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行期间日志已被删除"
+          }
+        }
+      }
+    },
+    "Its plist is quarantined": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 带有隔离标志"
+          }
+        }
+      }
+    },
+    "Its program is a folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序是文件夹"
+          }
+        }
+      }
+    },
+    "Its program is missing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序缺失"
+          }
+        }
+      }
+    },
+    "Its program is quarantined and may never start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序带有隔离标志，可能永远无法启动"
+          }
+        }
+      }
+    },
+    "Its program isn’t executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序不可执行"
+          }
+        }
+      }
+    },
+    "Its program path uses ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序路径使用了 ~"
+          }
+        }
+      }
+    },
+    "Its script can’t find %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脚本找不到 %@"
+          }
+        }
+      }
+    },
+    "Its script has Windows line endings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脚本使用 Windows 换行符"
+          }
+        }
+      }
+    },
+    "Its script’s interpreter is itself a script": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脚本解释器本身也是脚本"
+          }
+        }
+      }
+    },
+    "Its script’s interpreter isn’t executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "脚本解释器不可执行"
+          }
+        }
+      }
+    },
+    "Its start setting is ignored": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启动设置被忽略"
+          }
+        }
+      }
+    },
+    "Its working directory doesn’t exist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作目录不存在"
+          }
+        }
+      }
+    },
+    "Its working directory isn’t a full path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作目录不是完整路径"
+          }
+        }
+      }
+    },
+    "Its working directory uses ~": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作目录使用了 ~"
+          }
+        }
+      }
+    },
+    "It’s loaded now, but the plist carries macOS’s download flag and launchd refuses quarantined plists, so it won’t load again at the next login or reload.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前已加载，但此 plist 带有 macOS 下载标志，而 launchd 会拒绝带隔离标志的 plist，因此下次登录或重新加载时不会再次加载。"
+          }
+        }
+      }
+    },
+    "It’s stuck in a restart loop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "陷入循环重启"
+          }
+        }
+      }
+    },
+    "It’s switched off in Login Items": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在登录项中关闭"
+          }
+        }
+      }
+    },
+    "January": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1月"
+          }
+        }
+      }
+    },
+    "July": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7月"
+          }
+        }
+      }
+    },
+    "June": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6月"
+          }
+        }
+      }
+    },
+    "KeepAlive has AfterInitialDemand, so launchd keeps it running only after something has started it once, such as Run Now or another program.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 包含 AfterInitialDemand，因此只有在它被启动过一次后（例如通过“立即运行”或其他程序），launchd 才会让它保持运行。"
+          }
+        }
+      }
+    },
+    "KeepAlive is %@, not true, false or a dictionary, so launchd ignores it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 为%@，不是 true、false 或字典，因此 launchd 会忽略它。"
+          }
+        }
+      }
+    },
+    "KeepAlive is an empty dictionary, which does nothing.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 是空字典，不起作用。"
+          }
+        }
+      }
+    },
+    "KeepAlive only has %@, which on its own never starts it (macOS no longer uses NetworkState).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 仅包含 %@，仅凭此条件不会启动任务（macOS 已不再使用 NetworkState）。"
+          }
+        }
+      }
+    },
+    "KeepAlive only has %@, which on its own never starts it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 仅包含 %@，仅凭此条件不会启动任务。"
+          }
+        }
+      }
+    },
+    "KeepAlive only has %@, which on their own never start it (macOS no longer uses NetworkState).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 仅包含 %@，仅凭这些条件不会启动任务（macOS 已不再使用 NetworkState）。"
+          }
+        }
+      }
+    },
+    "KeepAlive only has %@, which on their own never start it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 仅包含 %@，仅凭这些条件不会启动任务。"
+          }
+        }
+      }
+    },
+    "KeepAlive’s %@ is %@, not true or false, so launchd ignores it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 的 %@ 为%@，不是 true 或 false，因此 launchd 会忽略它。"
+          }
+        }
+      }
+    },
+    "KeepAlive’s Crashed setting restarts it after a crash, but nothing starts it the first time.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KeepAlive 的 Crashed 设置会在崩溃后重新启动它，但没有任何方式会首次启动它。"
+          }
+        }
+      }
+    },
+    "Kept alive when %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当%@时保持运行"
+          }
+        }
+      }
+    },
+    "Kept alive when %@ after it’s first started": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首次启动后，当%@时保持运行"
+          }
+        }
+      }
+    },
+    "Killed (SIGKILL)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已终止（SIGKILL）"
+          }
+        }
+      }
+    },
+    "Killed by %@ (signal %lld): %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "被 %@ 终止（信号 %lld）：%@。"
+          }
+        }
+      }
+    },
+    "Killed by signal %lld.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "被信号 %lld 终止。"
+          }
+        }
+      }
+    },
+    "LD Manager can’t check this plist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LD Manager 无法检查此 plist"
+          }
+        }
+      }
+    },
+    "LD Manager can’t read this plist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LD Manager 无法读取此 plist"
+          }
+        }
+      }
+    },
+    "LD Manager’s helper didn’t answer. Repair it in the sidebar, or try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LD Manager 的助手未响应。在边栏中修复，或重试。"
+          }
+        }
+      }
+    },
+    "LD Manager’s helper refused: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LD Manager 的助手拒绝：%@"
+          }
+        }
+      }
+    },
+    "Label %@ differs from the file name — that’s fine": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label %@ 与文件名不同 — 这没问题"
+          }
+        }
+      }
+    },
+    "Label is a %@, not text": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label 是%@，不是文本"
+          }
+        }
+      }
+    },
+    "Label is blank": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label 为空"
+          }
+        }
+      }
+    },
+    "Label is missing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少 Label"
+          }
+        }
+      }
+    },
+    "Last run failed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次运行失败"
+          }
+        }
+      }
+    },
+    "Last run succeeded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次运行成功"
+          }
+        }
+      }
+    },
+    "LimitLoadToSessionType is an empty list": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LimitLoadToSessionType 为空列表"
+          }
+        }
+      }
+    },
+    "Load it into launchd now so its triggers take effect.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即加载到 launchd，使触发条件生效。"
+          }
+        }
+      }
+    },
+    "Load job": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载任务"
+          }
+        }
+      }
+    },
+    "Loaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已加载"
+          }
+        }
+      }
+    },
+    "Loaded, waiting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已加载，等待中"
+          }
+        }
+      }
+    },
+    "Loading…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在加载…"
+          }
+        }
+      }
+    },
+    "Loads only in %@ sessions": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在 %@ 会话中加载"
+          }
+        }
+      }
+    },
+    "Log can be written": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志可写入"
+          }
+        }
+      }
+    },
+    "March": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3月"
+          }
+        }
+      }
+    },
+    "May": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5月"
+          }
+        }
+      }
+    },
+    "Mondays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周一"
+          }
+        }
+      }
+    },
+    "Move to Trash…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移到废纸篓…"
+          }
+        }
+      }
+    },
+    "My Agents": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的代理"
+          }
+        }
+      }
+    },
+    "Neither Program nor ProgramArguments is set, so launchd refuses to load it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Program 和 ProgramArguments 均未设置，launchd 拒绝加载。"
+          }
+        }
+      }
+    },
+    "No Program or ProgramArguments": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少 Program 或 ProgramArguments"
+          }
+        }
+      }
+    },
+    "No job matches “%@”.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有与“%@”匹配的任务。"
+          }
+        }
+      }
+    },
+    "Not loaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载"
+          }
+        }
+      }
+    },
+    "Not reloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未重新加载"
+          }
+        }
+      }
+    },
+    "Not reloaded · it’s turned off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未重新加载 · 已关闭"
+          }
+        }
+      }
+    },
+    "Not run yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未运行"
+          }
+        }
+      }
+    },
+    "Not running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未运行"
+          }
+        }
+      }
+    },
+    "Not sent — it isn’t running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未发送 — 任务未运行"
+          }
+        }
+      }
+    },
+    "Not stuck in a restart loop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未陷入循环重启"
+          }
+        }
+      }
+    },
+    "Nothing in its plist makes launchd start it: no RunAtLoad, schedule, KeepAlive, watched paths, sockets or events. It runs only when something starts it, such as Run Now or another program.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 中没有任何设置会让 launchd 启动它：没有 RunAtLoad、计划、KeepAlive、监视路径、套接字或事件。它只会在被启动时运行，例如“立即运行”或其他程序。"
+          }
+        }
+      }
+    },
+    "November": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "11月"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正常"
+          }
+        }
+      }
+    },
+    "October": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10月"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭"
+          }
+        }
+      }
+    },
+    "Off in Login Items": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在登录项中关闭"
+          }
+        }
+      }
+    },
+    "Off · stopped PID %lld and won’t start again, not even after a restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭 · 已停止 PID %lld，不会再次启动，重新启动后也不会"
+          }
+        }
+      }
+    },
+    "Off · stopped PID %lld and won’t start again, not even at login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭 · 已停止 PID %lld，不会再次启动，登录时也不会"
+          }
+        }
+      }
+    },
+    "Off · won’t start again, not even after a restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭 · 不会再次启动，重新启动后也不会"
+          }
+        }
+      }
+    },
+    "Off · won’t start again, not even at login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭 · 不会再次启动，登录时也不会"
+          }
+        }
+      }
+    },
+    "On day %lld of %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@%1$lld日"
+          }
+        }
+      }
+    },
+    "On day %lld of each month": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每月 %lld 日"
+          }
+        }
+      }
+    },
+    "On demand": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按需"
+          }
+        }
+      }
+    },
+    "One of its arguments isn’t text": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其中一个参数不是文本"
+          }
+        }
+      }
+    },
+    "Only root can read it. launchd reads job plists as root, so the job works normally; its settings just can’t be checked here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅 root 可读取。launchd 以 root 身份读取任务 plist，因此任务正常运行，只是此处无法检查设置。"
+          }
+        }
+      }
+    },
+    "Only starts when asked": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅在请求时启动"
+          }
+        }
+      }
+    },
+    "Open Login Items settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开登录项设置"
+          }
+        }
+      }
+    },
+    "Open Terminal there": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在该位置打开终端"
+          }
+        }
+      }
+    },
+    "Open the job editor.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开任务编辑器。"
+          }
+        }
+      }
+    },
+    "Others can edit what runs as you": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他人可以修改以你的身份运行的内容"
+          }
+        }
+      }
+    },
+    "Owner and permissions are what launchd expects": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有者和权限符合 launchd 要求"
+          }
+        }
+      }
+    },
+    "PID %lld is still there after SIGKILL — it’s stuck in the kernel; restarting the Mac clears it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PID %lld 在收到 SIGKILL 后仍未退出 — 已卡在内核中；重新启动 Mac 可清除。"
+          }
+        }
+      }
+    },
+    "Plist can be checked": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可检查 plist"
+          }
+        }
+      }
+    },
+    "Plist defines a job": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 已定义任务"
+          }
+        }
+      }
+    },
+    "Plist has no usable Label": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 没有可用的 Label"
+          }
+        }
+      }
+    },
+    "Plist is valid": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 有效"
+          }
+        }
+      }
+    },
+    "Plist isn’t quarantined": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plist 无隔离标志"
+          }
+        }
+      }
+    },
+    "Plists in /Library must belong to root.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "/Library 中的 plist 必须属于 root。"
+          }
+        }
+      }
+    },
+    "Plists in /Library must belong to root. It’s running now, but it won’t load again at the next login or reload.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "/Library 中的 plist 必须属于 root。它当前正在运行，但下次登录或重新加载时不会再次加载。"
+          }
+        }
+      }
+    },
+    "Point the job at a program that exists. Shows a diff before saving.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将任务指向已存在的程序。保存前显示差异。"
+          }
+        }
+      }
+    },
+    "Previous: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次：%@"
+          }
+        }
+      }
+    },
+    "Program exists and is executable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序存在且可执行"
+          }
+        }
+      }
+    },
+    "Program is empty": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Program 为空"
+          }
+        }
+      }
+    },
+    "Program is empty. launchd only accepts a Program that starts with /, so it refuses to load this job. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Program 为空。launchd 只接受以 / 开头的 Program，因此会拒绝加载此任务。使用完整路径。"
+          }
+        }
+      }
+    },
+    "Program isn’t blocked by quarantine": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序未被隔离标志阻止"
+          }
+        }
+      }
+    },
+    "ProgramArguments item %lld is %@, but launchd expects text for every item, so the command may not run as written.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProgramArguments 的第 %lld 项为%@，但 launchd 要求每一项都是文本，因此命令可能无法按原样运行。"
+          }
+        }
+      }
+    },
+    "Quarantined, never approved": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "带有隔离标志，尚未批准"
+          }
+        }
+      }
+    },
+    "Ran and failed: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已运行但失败：%@"
+          }
+        }
+      }
+    },
+    "Ran and finished": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已运行并结束"
+          }
+        }
+      }
+    },
+    "Ran and finished, exit 0": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已运行并结束，退出码 0"
+          }
+        }
+      }
+    },
+    "Reloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新加载"
+          }
+        }
+      }
+    },
+    "Reloaded · running as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新加载 · 正在以 PID %lld 运行"
+          }
+        }
+      }
+    },
+    "Reloaded · the old copy (PID %lld) didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新加载 · 旧实例（PID %lld）未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Reloaded · the old copy didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新加载 · 旧实例未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Reloading… loading the new settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新加载… 正在加载新设置"
+          }
+        }
+      }
+    },
+    "Reloading… waiting for the old copy (PID %lld) to quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新加载… 等待旧实例（PID %lld）退出"
+          }
+        }
+      }
+    },
+    "Reloading… waiting for the old copy (PID %lld) to quit (%lld s)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新加载… 等待旧实例（PID %lld）退出（%lld 秒）"
+          }
+        }
+      }
+    },
+    "Remove quarantine": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除隔离标志"
+          }
+        }
+      }
+    },
+    "Remove the leftover file. A backup is kept in Recent Changes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除残留文件。备份保留在“最近更改”中。"
+          }
+        }
+      }
+    },
+    "Restart job": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新启动任务"
+          }
+        }
+      }
+    },
+    "Restart loop, output discarded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "循环重启，输出已丢弃"
+          }
+        }
+      }
+    },
+    "Restarted": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动"
+          }
+        }
+      }
+    },
+    "Restarted · now PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动 · 当前 PID %lld"
+          }
+        }
+      }
+    },
+    "Restarted · now PID %lld (was %lld)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动 · 当前 PID %lld（原为 %lld）"
+          }
+        }
+      }
+    },
+    "Restarted · ran and failed: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动 · 已运行但失败：%@"
+          }
+        }
+      }
+    },
+    "Restarted · ran and finished": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动 · 已运行并结束"
+          }
+        }
+      }
+    },
+    "Restarted · ran and finished, exit 0": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重新启动 · 已运行并结束，退出码 0"
+          }
+        }
+      }
+    },
+    "Restarting": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新启动"
+          }
+        }
+      }
+    },
+    "Restarting soon": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将重新启动"
+          }
+        }
+      }
+    },
+    "Restarting… waiting for PID %lld to quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新启动… 等待 PID %lld 退出"
+          }
+        }
+      }
+    },
+    "Restarting… waiting for the new copy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在重新启动… 等待新实例"
+          }
+        }
+      }
+    },
+    "Restarts after it succeeds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功后重新启动"
+          }
+        }
+      }
+    },
+    "Restarts when it fails": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败时重新启动"
+          }
+        }
+      }
+    },
+    "Restored and reloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复并重新加载"
+          }
+        }
+      }
+    },
+    "Restored and reloaded · running as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复并重新加载 · 正在以 PID %lld 运行"
+          }
+        }
+      }
+    },
+    "Restored · not reloaded because it’s turned off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复 · 因已关闭而未重新加载"
+          }
+        }
+      }
+    },
+    "Restored · the old copy (PID %lld) didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复 · 旧实例（PID %lld）未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Restored · the old copy didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复 · 旧实例未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Reveal plist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在访达中显示 plist"
+          }
+        }
+      }
+    },
+    "Root-only file: launchd reads it, LD Manager can’t": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅 root 可访问的文件：launchd 可读取，LD Manager 无法读取"
+          }
+        }
+      }
+    },
+    "Running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在运行"
+          }
+        }
+      }
+    },
+    "Running now as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以 PID %lld 运行"
+          }
+        }
+      }
+    },
+    "Saturdays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周六"
+          }
+        }
+      }
+    },
+    "Saved and reloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存并重新加载"
+          }
+        }
+      }
+    },
+    "Saved and reloaded · running as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存并重新加载 · 正在以 PID %lld 运行"
+          }
+        }
+      }
+    },
+    "Saved · not reloaded because it’s turned off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存 · 因已关闭而未重新加载"
+          }
+        }
+      }
+    },
+    "Saved · the old copy (PID %lld) didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存 · 旧实例（PID %lld）未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Saved · the old copy didn’t quit within %lld s, so the new settings aren’t loaded yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存 · 旧实例未在 %lld 秒内退出，因此新设置尚未加载"
+          }
+        }
+      }
+    },
+    "Sent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送"
+          }
+        }
+      }
+    },
+    "Sent %@ to PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已向 PID %2$lld 发送 %1$@"
+          }
+        }
+      }
+    },
+    "Sent %@ to PID %lld · still running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已向 PID %2$lld 发送 %1$@ · 仍在运行"
+          }
+        }
+      }
+    },
+    "Sent %@ · PID %lld quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送 %@ · PID %lld 已退出"
+          }
+        }
+      }
+    },
+    "Sent %@ · PID %lld quit · it started again as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送 %@ · PID %lld 已退出 · 已重新启动（PID %lld）"
+          }
+        }
+      }
+    },
+    "Sent %@ · PID %lld quit · launchd starts it again within %lld s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送 %@ · PID %lld 已退出 · launchd 会在 %lld 秒内重新启动"
+          }
+        }
+      }
+    },
+    "Sent bootout": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送 bootout"
+          }
+        }
+      }
+    },
+    "Sent bootout and SIGKILL to PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已向 PID %lld 发送 bootout 和 SIGKILL"
+          }
+        }
+      }
+    },
+    "Sent bootout · launchd unloads it and stops PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送 bootout · launchd 将卸载任务并停止 PID %lld"
+          }
+        }
+      }
+    },
+    "September": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "9月"
+          }
+        }
+      }
+    },
+    "Set the owner and mode launchd requires.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置 launchd 要求的所有者和权限模式。"
+          }
+        }
+      }
+    },
+    "Show the plist in Finder.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在访达中显示 plist。"
+          }
+        }
+      }
+    },
+    "Signal %@ isn’t supported. Use one of SIGTERM, SIGKILL, SIGINT, SIGHUP, SIGQUIT, SIGUSR1, SIGUSR2.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不支持信号 %@。可用信号：SIGTERM、SIGKILL、SIGINT、SIGHUP、SIGQUIT、SIGUSR1、SIGUSR2。"
+          }
+        }
+      }
+    },
+    "Signal %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信号 %lld"
+          }
+        }
+      }
+    },
+    "StartInterval is %@, not a whole number of seconds above 0, so launchd sets no timer.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StartInterval 为%@，不是大于 0 的整数秒，因此 launchd 不会设置定时器。"
+          }
+        }
+      }
+    },
+    "Started": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已启动"
+          }
+        }
+      }
+    },
+    "Started again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已再次启动"
+          }
+        }
+      }
+    },
+    "Started now instead of waiting out launchd’s restart delay · PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已立即启动，跳过 launchd 的重新启动延迟 · PID %lld"
+          }
+        }
+      }
+    },
+    "Starting…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在启动…"
+          }
+        }
+      }
+    },
+    "Starts when asked": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按需启动"
+          }
+        }
+      }
+    },
+    "Still running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍在运行"
+          }
+        }
+      }
+    },
+    "Still running after %lld s — PID %lld hasn’t quit.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 秒后仍在运行 — PID %lld 尚未退出。"
+          }
+        }
+      }
+    },
+    "Still running as PID %lld after %lld s · it’s ignoring SIGTERM": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld 秒后仍以 PID %1$lld 运行 · 忽略了 SIGTERM"
+          }
+        }
+      }
+    },
+    "Stop launchd from starting it until you’re ready. Reversible.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阻止 launchd 启动此任务，直到你准备好。可撤销。"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
+      }
+    },
+    "Stopped (%@)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止（%@）"
+          }
+        }
+      }
+    },
+    "Stopped · PID %lld quit after %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止 · PID %lld 在 %@ 后退出"
+          }
+        }
+      }
+    },
+    "Stopped · PID %lld quit after %@ · stays stopped until %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止 · PID %lld 在 %@ 后退出 · 保持停止，直到%@"
+          }
+        }
+      }
+    },
+    "Stopped · cancelled launchd’s pending restart · stays stopped until %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止 · 已取消 launchd 待执行的重新启动 · 保持停止，直到%@"
+          }
+        }
+      }
+    },
+    "Stopped · stays stopped until %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止 · 保持停止，直到%@"
+          }
+        }
+      }
+    },
+    "Stopped, but it started again as PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止，但又以 PID %lld 重新启动"
+          }
+        }
+      }
+    },
+    "Stopped, but launchd starts it again within %lld s · Keep It Off stops that": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止，但 launchd 会在 %lld 秒内再次启动它 · “保持关闭”可阻止此行为"
+          }
+        }
+      }
+    },
+    "Stopped, but launchd starts it again within %lld s · `ldm disable %@` keeps it off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止，但 launchd 会在 %lld 秒内再次启动它 · `ldm disable %@` 可使其保持关闭"
+          }
+        }
+      }
+    },
+    "Stopping": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在停止"
+          }
+        }
+      }
+    },
+    "Stopping…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在停止…"
+          }
+        }
+      }
+    },
+    "Stopping… sent SIGTERM to PID %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在停止… 已向 PID %lld 发送 SIGTERM"
+          }
+        }
+      }
+    },
+    "Stopping… unloading so launchd doesn’t restart it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在停止… 正在卸载，以免 launchd 重新启动它"
+          }
+        }
+      }
+    },
+    "Stopping… waiting for PID %lld to quit (%lld s)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在停止… 等待 PID %lld 退出（%lld 秒）"
+          }
+        }
+      }
+    },
+    "Sundays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周日"
+          }
+        }
+      }
+    },
+    "System Daemons": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统守护进程"
+          }
+        }
+      }
+    },
+    "System daemon": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统守护进程"
+          }
+        }
+      }
+    },
+    "The #! line of %@ ends in a carriage return, so macOS looks for an interpreter that doesn’t exist and every start fails with exit 78. Convert the script to LF line endings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 的 #! 行以回车符结尾，导致 macOS 查找不存在的解释器，因此每次启动都会失败（退出码 78）。将脚本转换为 LF 换行符。"
+          }
+        }
+      }
+    },
+    "The file is a property list but not a dictionary.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此文件是属性列表，但不是字典。"
+          }
+        }
+      }
+    },
+    "The first ProgramArguments item isn’t a path": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProgramArguments 的第一项不是路径"
+          }
+        }
+      }
+    },
+    "The first item of ProgramArguments, which names the program, is empty or isn’t text, so launchd has nothing to run.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProgramArguments 的第一项（用于指定程序）为空或不是文本，launchd 没有可运行的程序。"
+          }
+        }
+      }
+    },
+    "The job contains values that can’t be stored in a plist.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务包含无法存入 plist 的值。"
+          }
+        }
+      }
+    },
+    "The plist carries macOS’s download flag (com.apple.quarantine), usually because it came from a download. launchd won’t load quarantined plists, at login or by hand, so this job never runs.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 plist 带有 macOS 的下载标志（com.apple.quarantine），通常是因为文件来自下载。无论是登录时还是手动加载，launchd 都不会加载带有隔离标志的 plist，因此此任务永远不会运行。"
+          }
+        }
+      }
+    },
+    "The plist is writable by every user, and launchd refuses such files (it reports only “Input/output error”).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有用户都可写入此 plist，而 launchd 会拒绝这类文件（只报告“Input/output error”）。"
+          }
+        }
+      }
+    },
+    "The plist is writable by every user, and launchd refuses such files (it reports only “Input/output error”). It’s running now, but it won’t load again at the next login or reload.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有用户都可写入此 plist，而 launchd 会拒绝这类文件（只报告“Input/output error”）。它当前正在运行，但下次登录或重新加载时不会再次加载。"
+          }
+        }
+      }
+    },
+    "The plist on disk is broken": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "磁盘上的 plist 已损坏"
+          }
+        }
+      }
+    },
+    "The program the job points at, %@, doesn’t exist, so every start fails immediately (exit 78).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务指向的程序 %@ 不存在，因此每次启动都会立即失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "The program’s code signature is invalid, so macOS killed it before it ran.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "程序的代码签名无效，因此 macOS 在运行前终止了它。"
+          }
+        }
+      }
+    },
+    "This job is disabled. Turn on Keep this job active first.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此任务已停用。先开启“保持此任务启用”。"
+          }
+        }
+      }
+    },
+    "This needs administrator rights.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此操作需要管理员权限。"
+          }
+        }
+      }
+    },
+    "This plist defines no job (no Label and no program), so launchd skips it and nothing runs. Apps sometimes leave these behind; Google’s updater does. It also carries macOS’s download flag. It’s safe to leave it or move it to the Trash.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 plist 未定义任何任务（没有 Label，也没有程序），因此 launchd 会跳过它，不会运行任何内容。App 有时会留下这类文件，例如 Google 更新器。它还带有 macOS 的下载标志。保留或移到废纸篓都没问题。"
+          }
+        }
+      }
+    },
+    "This plist defines no job (no Label and no program), so launchd skips it and nothing runs. Apps sometimes leave these behind; Google’s updater does. It’s safe to leave it or move it to the Trash.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 plist 未定义任何任务（没有 Label，也没有程序），因此 launchd 会跳过它，不会运行任何内容。App 有时会留下这类文件，例如 Google 更新器。保留或移到废纸篓都没问题。"
+          }
+        }
+      }
+    },
+    "Thursdays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周四"
+          }
+        }
+      }
+    },
+    "Tuesdays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周二"
+          }
+        }
+      }
+    },
+    "Turn it back on under App Background Activity. Only you can change this switch.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 App 后台活动中重新开启。只有你能更改此开关。"
+          }
+        }
+      }
+    },
+    "Turning off… unloading (PID %lld)…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在关闭… 正在卸载（PID %lld）…"
+          }
+        }
+      }
+    },
+    "Turning off… unloading (PID %lld, %lld s)…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在关闭… 正在卸载（PID %lld，%lld 秒）…"
+          }
+        }
+      }
+    },
+    "Turning off… unloading…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在关闭… 正在卸载…"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知"
+          }
+        }
+      }
+    },
+    "Unloaded": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已卸载"
+          }
+        }
+      }
+    },
+    "Unloaded · loads again at the next restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已卸载 · 下次重新启动时再次加载"
+          }
+        }
+      }
+    },
+    "Unloaded · loads again at your next login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已卸载 · 下次登录时再次加载"
+          }
+        }
+      }
+    },
+    "Unloaded · stopped PID %lld · loads again at the next restart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已卸载 · 已停止 PID %lld · 下次重新启动时再次加载"
+          }
+        }
+      }
+    },
+    "Unloaded · stopped PID %lld · loads again at your next login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已卸载 · 已停止 PID %lld · 下次登录时再次加载"
+          }
+        }
+      }
+    },
+    "Unloading (PID %lld)…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在卸载（PID %lld）…"
+          }
+        }
+      }
+    },
+    "Unloading (PID %lld, %lld s)…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在卸载（PID %lld，%lld 秒）…"
+          }
+        }
+      }
+    },
+    "Unloading…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在卸载…"
+          }
+        }
+      }
+    },
+    "User agent": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用户代理"
+          }
+        }
+      }
+    },
+    "Waiting for PID %lld to quit before starting…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待 PID %lld 退出后再启动…"
+          }
+        }
+      }
+    },
+    "Wasn’t running · nothing to stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未在运行 · 无需停止"
+          }
+        }
+      }
+    },
+    "Wednesdays": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每周三"
+          }
+        }
+      }
+    },
+    "When %@ changes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当 %@ 变化时"
+          }
+        }
+      }
+    },
+    "When %lld paths change": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当 %lld 个路径变化时"
+          }
+        }
+      }
+    },
+    "When a volume mounts": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "宗卷挂载时"
+          }
+        }
+      }
+    },
+    "When another process asks for it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他进程请求时"
+          }
+        }
+      }
+    },
+    "When files arrive in %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当 %@ 中出现文件时"
+          }
+        }
+      }
+    },
+    "Working directory exists": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作目录存在"
+          }
+        }
+      }
+    },
+    "a %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    },
+    "a path exists": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "路径存在"
+          }
+        }
+      }
+    },
+    "a remote protocol error": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远程协议错误"
+          }
+        }
+      }
+    },
+    "a service is unavailable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务不可用"
+          }
+        }
+      }
+    },
+    "a system file is missing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少系统文件"
+          }
+        }
+      }
+    },
+    "a temporary failure; retrying may work": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "临时失败；重试可能成功"
+          }
+        }
+      }
+    },
+    "aborted (crash)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中止（崩溃）"
+          }
+        }
+      }
+    },
+    "alarm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "定时器超时"
+          }
+        }
+      }
+    },
+    "an input file didn’t exist or wasn’t readable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入文件不存在或不可读"
+          }
+        }
+      }
+    },
+    "an input/output error": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入/输出错误"
+          }
+        }
+      }
+    },
+    "an operating system error": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作系统错误"
+          }
+        }
+      }
+    },
+    "an output file couldn’t be created": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法创建输出文件"
+          }
+        }
+      }
+    },
+    "another job is running": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "另一个任务正在运行"
+          }
+        }
+      }
+    },
+    "asked to terminate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到终止请求"
+          }
+        }
+      }
+    },
+    "at boot": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开机时"
+          }
+        }
+      }
+    },
+    "at login": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录时"
+          }
+        }
+      }
+    },
+    "broken pipe": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管道断开"
+          }
+        }
+      }
+    },
+    "bus error (crash)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总线错误（崩溃）"
+          }
+        }
+      }
+    },
+    "configuration error — for launchd jobs usually a missing or non-executable program": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配置错误 — 对 launchd 任务来说，通常是程序缺失或不可执行"
+          }
+        }
+      }
+    },
+    "data blob": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据块"
+          }
+        }
+      }
+    },
+    "date": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日期"
+          }
+        }
+      }
+    },
+    "dictionary": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字典"
+          }
+        }
+      }
+    },
+    "file size limit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "超出文件大小限制"
+          }
+        }
+      }
+    },
+    "first started": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首次启动"
+          }
+        }
+      }
+    },
+    "hang-up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "挂断"
+          }
+        }
+      }
+    },
+    "illegal instruction (crash)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非法指令（崩溃）"
+          }
+        }
+      }
+    },
+    "internal software error": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内部软件错误"
+          }
+        }
+      }
+    },
+    "interrupted": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中断"
+          }
+        }
+      }
+    },
+    "it crashed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务崩溃"
+          }
+        }
+      }
+    },
+    "killed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "强制终止"
+          }
+        }
+      }
+    },
+    "launchctl %@ didn’t return within 60 s.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchctl %@ 在 60 秒内未返回。"
+          }
+        }
+      }
+    },
+    "launchd accepts it; macOS’s plist parser doesn’t": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 可接受，但 macOS 的 plist 解析器不接受"
+          }
+        }
+      }
+    },
+    "launchd already has a job with this Label, loaded from another file (%@).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 中已加载使用此 Label 的任务，来自另一个文件（%@）。"
+          }
+        }
+      }
+    },
+    "launchd can’t change to %@, so every start fails with exit 78 before the program runs.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法切换到 %@，因此每次启动都会在程序运行前失败（退出码 78）。"
+          }
+        }
+      }
+    },
+    "launchd can’t do that for this kind of job.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法对这类任务执行此操作。"
+          }
+        }
+      }
+    },
+    "launchd can’t find its program": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 找不到该程序"
+          }
+        }
+      }
+    },
+    "launchd can’t open its log, so it won’t start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法打开日志，因此不会启动"
+          }
+        }
+      }
+    },
+    "launchd can’t parse this file, although other tools can read it (an old OpenStep format, an element like <true></true>, or invalid <data>).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "虽然其他工具可以读取，但 launchd 无法解析此文件（旧版 OpenStep 格式、类似 <true></true> 的元素或无效的 <data>）。"
+          }
+        }
+      }
+    },
+    "launchd can’t read this plist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法读取此 plist"
+          }
+        }
+      }
+    },
+    "launchd can’t start it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法启动此任务"
+          }
+        }
+      }
+    },
+    "launchd couldn’t start it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 无法启动此任务"
+          }
+        }
+      }
+    },
+    "launchd didn’t start a new copy within %lld s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 未在 %lld 秒内启动新实例"
+          }
+        }
+      }
+    },
+    "launchd didn’t start it within a few seconds": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 未在几秒内启动它"
+          }
+        }
+      }
+    },
+    "launchd doesn’t expand ~ and treats %@ as relative to /, which doesn’t exist, so every start fails with exit 78. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会展开 ~，会将 %@ 视为相对于 / 的路径；该路径不存在，因此每次启动都会失败（退出码 78）。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd doesn’t expand ~. It treats %@ as relative to %@, can’t create or open the log there, and every start fails with exit 78. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会展开 ~，而是会将 %@ 视为相对于 %@ 的路径，无法在该处创建或打开日志，因此每次启动都会失败（退出码 78）。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd doesn’t expand ~: it writes the log to %@, creating a folder literally named “~” in %@. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会展开 ~：它会将日志写入 %@，并在 %@ 中创建一个名为“~”的文件夹。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd doesn’t have this job loaded, so its schedule and other triggers do nothing. It was probably added or changed since you logged in, or something unloaded it. launchd loads it again at your next boot.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 未加载此任务，因此计划和其他触发条件都不会生效。可能是在登录后添加或更改的，也可能已被卸载。launchd 会在下次开机时再次加载。"
+          }
+        }
+      }
+    },
+    "launchd doesn’t have this job loaded, so its schedule and other triggers do nothing. It was probably added or changed since you logged in, or something unloaded it. launchd loads it again at your next login.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 未加载此任务，因此计划和其他触发条件都不会生效。可能是在登录后添加或更改的，也可能已被卸载。launchd 会在下次登录时再次加载。"
+          }
+        }
+      }
+    },
+    "launchd doesn’t have this job loaded.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 未加载此任务。"
+          }
+        }
+      }
+    },
+    "launchd has it enabled, but System Settings → General → Login Items → App Background Activity has it switched off, so macOS won’t let it run.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 已启用此任务，但系统设置 → 通用 → 登录项 → App 后台活动中的开关已关闭，因此 macOS 不允许它运行。"
+          }
+        }
+      }
+    },
+    "launchd has started it %@ times and it keeps failing (%@)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 已启动此任务 %@ 次，但持续失败（%@）。"
+          }
+        }
+      }
+    },
+    "launchd has started it %@ times and it keeps failing (%@) Its output goes to /dev/null, so nothing records why.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 已启动此任务 %@ 次，但持续失败（%@）。输出被重定向到 /dev/null，因此未记录原因。"
+          }
+        }
+      }
+    },
+    "launchd is already doing something with this job (or it’s already loaded). Try again in a few seconds.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 正在处理此任务（或已加载）。几秒后再试。"
+          }
+        }
+      }
+    },
+    "launchd is busy with this job. Try again in a few seconds.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 正在处理此任务。几秒后再试。"
+          }
+        }
+      }
+    },
+    "launchd is running a different file with this Label": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 正在运行另一个带有此 Label 的文件"
+          }
+        }
+      }
+    },
+    "launchd is still running the copy it loaded earlier, but it will refuse this file at the next login or reload: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 仍在运行之前加载的实例，但在下次登录或重新加载时会拒绝此文件：%@"
+          }
+        }
+      }
+    },
+    "launchd isn’t a shell and doesn’t expand ~, so every start fails with exit 78. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不是 shell，不会展开 ~，因此每次启动都会失败（退出码 78）。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd keeps this Apple job running; it can’t be stopped here. Restart is available.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 会保持此 Apple 任务运行，无法在此停止，但可以重新启动。"
+          }
+        }
+      }
+    },
+    "launchd loaded “%@” from %@, not from this file, so this plist’s settings aren’t the ones in effect.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 加载的“%@”来自 %@，不是来自此文件，因此当前生效的不是此 plist 的设置。"
+          }
+        }
+      }
+    },
+    "launchd looks for “%@” only in /usr/bin, /bin, /usr/sbin and /sbin — not your shell’s PATH — so every start fails with exit 78. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 仅在 /usr/bin、/bin、/usr/sbin 和 /sbin 中查找“%@”，不会搜索 shell 的 PATH，因此每次启动都会失败（退出码 78）。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd only accepts a Program that starts with /, so it refuses to load this job. Use the full path.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 只接受以 / 开头的 Program，因此会拒绝加载此任务。使用完整路径。"
+          }
+        }
+      }
+    },
+    "launchd only loads your agents from plists owned by you or by root.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 只会加载属于你或 root 的代理 plist。"
+          }
+        }
+      }
+    },
+    "launchd only loads your agents from plists owned by you or by root. It’s running now, but it won’t load again at the next login or reload.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 只会加载属于你或 root 的代理 plist。它当前正在运行，但下次登录或重新加载时不会再次加载。"
+          }
+        }
+      }
+    },
+    "launchd opens %@ before starting the program, but %@. Every start fails with exit 78 and the program never runs.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 会在启动程序前打开 %@，但 %@。每次启动都会失败（退出码 78），程序不会运行。"
+          }
+        }
+      }
+    },
+    "launchd opens a fresh log file when it starts the job again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 再次启动此任务时会打开新的日志文件。"
+          }
+        }
+      }
+    },
+    "launchd passes %@ literally: the program receives “~” instead of your home folder. Use full paths, or run it through /bin/sh -c.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 会原样传递 %@：程序收到的是“~”，而不是你的个人文件夹。使用完整路径，或通过 /bin/sh -c 运行。"
+          }
+        }
+      }
+    },
+    "launchd reads it, but macOS’s own plist parser rejects part of it (for example a malformed number or invalid text), so its settings can’t be checked here. It probably loads; fixing the file makes it checkable.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 能读取它，但 macOS 自带的 plist 解析器会拒绝其中一部分（例如格式错误的数字或无效文本），因此此处无法检查设置。它应该能加载；修复文件后即可检查。"
+          }
+        }
+      }
+    },
+    "launchd refused to load it. The plist may be invalid (check with ldm doctor), or the old copy is still shutting down — try again in a few seconds.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 拒绝加载。plist 可能无效（可用 ldm doctor 检查），或旧实例仍在关闭中 — 几秒后再试。"
+          }
+        }
+      }
+    },
+    "launchd refuses this file: it’s quarantined": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 拒绝此文件：带有隔离标志"
+          }
+        }
+      }
+    },
+    "launchd rejected the request as invalid.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 认为请求无效，已拒绝。"
+          }
+        }
+      }
+    },
+    "launchd rejected the request.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 拒绝了该请求。"
+          }
+        }
+      }
+    },
+    "launchd reported an input/output error.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 报告了输入/输出错误。"
+          }
+        }
+      }
+    },
+    "launchd says there’s no such process.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 报告不存在此进程。"
+          }
+        }
+      }
+    },
+    "launchd still lists it after %lld s": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 秒后 launchd 仍列出此任务"
+          }
+        }
+      }
+    },
+    "launchd still lists it after %lld s · PID %lld hasn’t quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 秒后 launchd 仍列出此任务 · PID %lld 尚未退出"
+          }
+        }
+      }
+    },
+    "launchd tried to start it and the start itself failed (it records exit 78, but the program never ran). Check its program, working directory and log paths.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 尝试启动但未能成功（记录为退出码 78，程序实际未运行）。检查程序路径、工作目录和日志路径。"
+          }
+        }
+      }
+    },
+    "launchd will never load it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 永远不会加载它"
+          }
+        }
+      }
+    },
+    "launchd won’t load a plist that carries macOS’s quarantine flag (it was downloaded). Remove the flag to load it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会加载带有 macOS 隔离标志的 plist（文件来自下载）。移除该标志即可加载。"
+          }
+        }
+      }
+    },
+    "launchd won’t load this plist: anyone can edit it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会加载此 plist：任何人都能编辑它"
+          }
+        }
+      }
+    },
+    "launchd won’t load this plist: it belongs to another user": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会加载此 plist：属于其他用户"
+          }
+        }
+      }
+    },
+    "launchd won’t load this plist: it isn’t owned by root": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "launchd 不会加载此 plist：所有者不是 root"
+          }
+        }
+      }
+    },
+    "list": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "列表"
+          }
+        }
+      }
+    },
+    "macOS blocks its program": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 阻止了该程序"
+          }
+        }
+      }
+    },
+    "macOS ended it to free memory": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 为释放内存将其终止"
+          }
+        }
+      }
+    },
+    "macOS protects this Apple job (System Integrity Protection).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 Apple 任务受 macOS 保护（系统完整性保护）。"
+          }
+        }
+      }
+    },
+    "macOS refused to run the program (%@), for example because it isn’t properly signed.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 拒绝运行该程序（%@），例如因为未正确签名。"
+          }
+        }
+      }
+    },
+    "macOS stopped it before it ran": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 在运行前停止了它"
+          }
+        }
+      }
+    },
+    "non-text value": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非文本值"
+          }
+        }
+      }
+    },
+    "not owned by root": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有者不是 root"
+          }
+        }
+      }
+    },
+    "number": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数字"
+          }
+        }
+      }
+    },
+    "on exit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务退出"
+          }
+        }
+      }
+    },
+    "owned by user %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "属于用户 %@"
+          }
+        }
+      }
+    },
+    "permission denied": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "权限被拒绝"
+          }
+        }
+      }
+    },
+    "quit": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出"
+          }
+        }
+      }
+    },
+    "segmentation fault (crash)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "段错误（崩溃）"
+          }
+        }
+      }
+    },
+    "the host doesn’t exist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主机不存在"
+          }
+        }
+      }
+    },
+    "the input data was incorrect": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入数据不正确"
+          }
+        }
+      }
+    },
+    "the network is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络已连接"
+          }
+        }
+      }
+    },
+    "the number %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数字 %@"
+          }
+        }
+      }
+    },
+    "the program was called with the wrong arguments": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "调用程序时传入了错误的参数"
+          }
+        }
+      }
+    },
+    "the text “%@”": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文本“%@”"
+          }
+        }
+      }
+    },
+    "the user doesn’t exist": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用户不存在"
+          }
+        }
+      }
+    },
+    "trace trap (crash)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟踪陷阱（崩溃）"
+          }
+        }
+      }
+    },
+    "true/false value": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "布尔值"
+          }
+        }
+      }
+    },
+    "user signal 1": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用户信号 1"
+          }
+        }
+      }
+    },
+    "user signal 2": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用户信号 2"
+          }
+        }
+      }
+    },
+    "writable by everyone (%@)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有人可写（%@）"
+          }
+        }
+      }
+    },
+    "writable by group %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 组可写"
+          }
+        }
+      }
+    },
+    "writable by group everyone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "everyone 组可写"
+          }
+        }
+      }
+    },
+    "you click Start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点按“启动”"
+          }
+        }
+      }
+    },
+    "“%@” is disabled. Turn on Keep this job active first.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”已停用。先开启“保持此任务启用”。"
+          }
+        }
+      }
+    },
+    "“%@” matches %lld jobs: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”匹配 %lld 个任务：%@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

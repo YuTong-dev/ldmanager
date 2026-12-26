@@ -37,8 +37,10 @@ public struct BackgroundItem: Equatable, Sendable {
 
     /// "Off in Login Items", "Blocked by policy", "Allowed".
     public var summary: String {
-        if !isAllowed { return "Blocked by policy" }
-        return isEnabled ? "Allowed" : "Off in Login Items"
+        if !isAllowed { return String(localized: "Blocked by policy", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale) }
+        return isEnabled
+            ? String(localized: "Allowed", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+            : String(localized: "Off in Login Items", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
     }
 
     /// Who System Settings shows as the owner.

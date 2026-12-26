@@ -11,6 +11,7 @@ struct LDManagerApp: App {
     private let relaunchedForUpdate: Bool
 
     init() {
+        CoreLocalization.isEnabled = true
         let model = AppModel()
         let updater = AppUpdater()
         updater.model = model

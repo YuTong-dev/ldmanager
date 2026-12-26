@@ -223,7 +223,7 @@ public enum Launchctl {
         case .stop:
             if job.restartsOnItsOwn {
                 if job.scope.isReadOnly {
-                    throw LDError.invalid("launchd keeps this Apple job running; it can’t be stopped here. Restart is available.")
+                    throw LDError.invalid(String(localized: "launchd keeps this Apple job running; it can’t be stopped here. Restart is available.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale))
                 }
                 guard job.isLoaded else { return .alreadyStopped(notLoaded: true) }
                 guard job.stopUnloads else { return .alreadyStopped(notLoaded: false) }
@@ -437,32 +437,50 @@ public enum Launchctl {
     /// Plain-language explanation of a launchctl failure, by verb and exit status.
     public static func explain(verb: String, status: Int32, message: String, title: String? = nil,
                                quarantinedPlist: Bool = false) -> String {
-        let name = title.map { "“\($0)”" } ?? "This job"
         if quarantinedPlist {
-            return "launchd won’t load a plist that carries macOS’s quarantine flag (it was downloaded). Remove the flag to load it."
+            return String(localized: "launchd won’t load a plist that carries macOS’s quarantine flag (it was downloaded). Remove the flag to load it.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
         switch status {
-        case Shell.timedOutStatus: return "launchctl \(verb) didn’t return within 60 s."
+        case Shell.timedOutStatus:
+            return String(localized: "launchctl \(verb) didn’t return within 60 s.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         case -1 where message.isEmpty || message.contains("helper"):
-            return "LD Manager’s helper didn’t answer. Repair it in the sidebar, or try again."
-        case -1: return message
-        case 64: return "LD Manager’s helper refused: \(message)"
+            return String(localized: "LD Manager’s helper didn’t answer. Repair it in the sidebar, or try again.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case -1:
+            return message
+        case 64:
+            return String(localized: "LD Manager’s helper refused: \(message)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         case 1 where message.contains("helper refused") || message.contains("isn’t allowed") || message.contains("Only "):
-            return "LD Manager’s helper refused: \(message)"
-        case 1: return "This needs administrator rights."
-        case 3: return "launchd says there’s no such process."
+            return String(localized: "LD Manager’s helper refused: \(message)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 1:
+            return String(localized: "This needs administrator rights.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 3:
+            return String(localized: "launchd says there’s no such process.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         case 5 where verb == "bootstrap":
-            return "launchd refused to load it. The plist may be invalid (check with ldm doctor), or the old copy is still shutting down — try again in a few seconds."
-        case 5: return "launchd reported an input/output error."
-        case 16: return "launchd is busy with this job. Try again in a few seconds."
-        case 17 where verb == "bootstrap": return "launchd already has a job with this Label, loaded from another file (\(message.replacingOccurrences(of: "Already loaded from ", with: "")))."
-        case 22: return "launchd rejected the request as invalid."
-        case 37: return "launchd is already doing something with this job (or it’s already loaded). Try again in a few seconds."
-        case 113: return "launchd doesn’t have this job loaded."
-        case 119: return "\(name) is disabled. Turn on Keep this job active first."
-        case 125, 134: return "launchd can’t do that for this kind of job."
-        case 150: return "macOS protects this Apple job (System Integrity Protection)."
-        default: return "launchd rejected the request."
+            return String(localized: "launchd refused to load it. The plist may be invalid (check with ldm doctor), or the old copy is still shutting down — try again in a few seconds.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 5:
+            return String(localized: "launchd reported an input/output error.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 16:
+            return String(localized: "launchd is busy with this job. Try again in a few seconds.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 17 where verb == "bootstrap":
+            let otherPath = message.replacingOccurrences(of: "Already loaded from ", with: "")
+            return String(localized: "launchd already has a job with this Label, loaded from another file (\(otherPath)).", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 22:
+            return String(localized: "launchd rejected the request as invalid.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 37:
+            return String(localized: "launchd is already doing something with this job (or it’s already loaded). Try again in a few seconds.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 113:
+            return String(localized: "launchd doesn’t have this job loaded.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 119:
+            if let title {
+                return String(localized: "“\(title)” is disabled. Turn on Keep this job active first.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+            }
+            return String(localized: "This job is disabled. Turn on Keep this job active first.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 125, 134:
+            return String(localized: "launchd can’t do that for this kind of job.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case 150:
+            return String(localized: "macOS protects this Apple job (System Integrity Protection).", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        default:
+            return String(localized: "launchd rejected the request.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
     }
 
@@ -554,14 +572,24 @@ public enum LDError: LocalizedError, Equatable {
 
     public var errorDescription: String? {
         switch self {
-        case .readOnly(let l): "\(l) is an Apple job on the read-only system volume."
-        case .authorizationCancelled: "Administrator authorization was cancelled."
-        case .launchd(let m): m
-        case .launchctl(let f): "\(f.explanation) (launchctl \(f.verb) exited \(f.status): \(f.message))"
-        case .notFound(let q): "No job matches “\(q)”."
-        case .ambiguous(let q, let c): "“\(q)” matches \(c.count) jobs: \(c.prefix(6).joined(separator: ", "))\(c.count > 6 ? ", …" : "")"
-        case .invalid(let m): m
-        case .io(let m): m
+        case .readOnly(let l):
+            return String(localized: "\(l) is an Apple job on the read-only system volume.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .authorizationCancelled:
+            return String(localized: "Administrator authorization was cancelled.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .launchd(let m):
+            return m
+        case .launchctl(let f):
+            let status = Int(f.status)
+            return String(localized: "\(f.explanation) (launchctl \(f.verb) exited \(status): \(f.message))", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .notFound(let q):
+            return String(localized: "No job matches “\(q)”.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .ambiguous(let q, let c):
+            let list = c.prefix(6).joined(separator: ", ") + (c.count > 6 ? ", …" : "")
+            return String(localized: "“\(q)” matches \(c.count) jobs: \(list)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .invalid(let m):
+            return m
+        case .io(let m):
+            return m
         }
     }
 }

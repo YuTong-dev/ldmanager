@@ -236,7 +236,7 @@ extension AppModel {
         case .turnOff, .keepOff:
             begin(kind, job, phase: job.pid.map { String(localized: "Turning off… waiting for PID \($0) to quit") } ?? String(localized: "Turning off…"),
                   ldm: ["disable", label]) { fresh, phase in
-                try Lifecycle.takeDown(.disable, fresh) { phase($0.replacingOccurrences(of: "Unloading", with: String(localized: "Turning off… unloading"))) }
+                try Lifecycle.takeDown(.disable, fresh, turningOff: true, onPhase: phase)
             }
         case .load:
             begin(kind, job, phase: String(localized: "Loading…"), ldm: ["load", label]) { fresh, _ in

@@ -3,6 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "LDManager",
+    defaultLocalization: "en",
     platforms: [.macOS(.v26)],
     products: [
         .library(name: "LDCore", targets: ["LDCore"]),
@@ -13,7 +14,11 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-argument-parser", from: "1.5.0"),
     ],
     targets: [
-        .target(name: "LDCore", swiftSettings: [.swiftLanguageMode(.v5)]),
+        .target(
+            name: "LDCore",
+            resources: [.process("Resources")],
+            swiftSettings: [.swiftLanguageMode(.v5)]
+        ),
         .executableTarget(
             name: "ldm",
             dependencies: ["LDCore", .product(name: "ArgumentParser", package: "swift-argument-parser")],

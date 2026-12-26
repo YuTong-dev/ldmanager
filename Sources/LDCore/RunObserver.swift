@@ -30,14 +30,23 @@ public struct RunOutcome: Sendable, Equatable {
     public var summary: String {
         var text: String
         switch result {
-        case .running(let pid): text = "Running now as PID \(pid)"
-        case .finished(let exit?) where exit != 0: text = "Ran and failed: \(ExitCode.short(exit))"
-        case .finished(let exit): text = "Ran and finished" + (exit == 0 ? ", exit 0" : "")
-        case .didNotStart: text = "launchd didn’t start it within a few seconds"
+        case .running(let pid):
+            text = String(localized: "Running now as PID \(pid)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .finished(let exit?) where exit != 0:
+            let short = ExitCode.short(exit)
+            text = String(localized: "Ran and failed: \(short)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .finished(0):
+            text = String(localized: "Ran and finished, exit 0", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .finished:
+            text = String(localized: "Ran and finished", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .didNotStart:
+            text = String(localized: "launchd didn’t start it within a few seconds", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
         switch logChanged {
-        case true?: text += " · wrote to its log"
-        case false?: text += " · log unchanged"
+        case true?:
+            text = String(localized: "\(text) · wrote to its log", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case false?:
+            text = String(localized: "\(text) · log unchanged", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         case nil: break
         }
         return text

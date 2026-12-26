@@ -290,6 +290,7 @@ struct ProblemDetail: View {
 
     var headline: String {
         guard let h = diagnosis.primary?.headline else { return job.title }
+        if CoreLocalization.isNonEnglish { return h }
         let lowered = h.prefix(1).lowercased() + h.dropFirst()
         return h.hasPrefix("Its ") || h.hasPrefix("It ") ? "\(job.title): \(lowered)" : h
     }

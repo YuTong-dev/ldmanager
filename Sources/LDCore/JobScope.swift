@@ -13,22 +13,22 @@ public enum JobScope: String, CaseIterable, Codable, Sendable, Identifiable {
 
     public var title: String {
         switch self {
-        case .user: "My Agents"
-        case .allUsers: "All Users’ Agents"
-        case .system: "System Daemons"
-        case .appleAgent: "Apple Agents"
-        case .appleDaemon: "Apple Daemons"
+        case .user: String(localized: "My Agents", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .allUsers: String(localized: "All Users’ Agents", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .system: String(localized: "System Daemons", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .appleAgent: String(localized: "Apple Agents", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .appleDaemon: String(localized: "Apple Daemons", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
     }
 
     /// Short kind shown on a job ("User agent").
     public var kind: String {
         switch self {
-        case .user: "User agent"
-        case .allUsers: "Agent for all users"
-        case .system: "System daemon"
-        case .appleAgent: "Apple agent"
-        case .appleDaemon: "Apple daemon"
+        case .user: String(localized: "User agent", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .allUsers: String(localized: "Agent for all users", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .system: String(localized: "System daemon", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .appleAgent: String(localized: "Apple agent", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .appleDaemon: String(localized: "Apple daemon", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
     }
 

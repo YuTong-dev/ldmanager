@@ -20,7 +20,7 @@ public struct Dismissal: Codable, Hashable, Sendable {
     }
 
     func covers(_ finding: Finding, of job: Job) -> Bool {
-        label == job.label && findingID == finding.id && headline == finding.headline
+        label == job.label && findingID == finding.id && (headline == finding.key || headline == finding.headline)
     }
 }
 
@@ -52,7 +52,7 @@ public enum Dismissals {
         let modified = modificationDate(diagnosis.job)
         for f in diagnosis.findings where f.severity >= .warning {
             all.removeAll { $0.label == diagnosis.job.label && $0.findingID == f.id }
-            all.append(Dismissal(label: diagnosis.job.label, findingID: f.id, headline: f.headline, plistModified: modified))
+            all.append(Dismissal(label: diagnosis.job.label, findingID: f.id, headline: f.key, plistModified: modified))
         }
         try save(all, to: url)
     }

@@ -40,12 +40,13 @@ public struct JobDefinition: @unchecked Sendable {
         do {
             let obj = try PropertyListSerialization.propertyList(from: data, format: nil)
             guard let dict = obj as? [String: Any] else {
-                return JobDefinition(url: url, scope: scope, raw: [:], parseError: "The file is a property list but not a dictionary.")
+                return JobDefinition(url: url, scope: scope, raw: [:],
+                                     parseError: String(localized: "The file is a property list but not a dictionary.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale))
             }
             if launchd == false {
                 // Foundation reads it, launchd doesn't (OpenStep format, <true></true>, bad base64…).
                 return JobDefinition(url: url, scope: scope, raw: dict,
-                                     parseError: "launchd can’t parse this file, although other tools can read it (an old OpenStep format, an element like <true></true>, or invalid <data>).")
+                                     parseError: String(localized: "launchd can’t parse this file, although other tools can read it (an old OpenStep format, an element like <true></true>, or invalid <data>).", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale))
             }
             return JobDefinition(url: url, scope: scope, raw: dict)
         } catch {

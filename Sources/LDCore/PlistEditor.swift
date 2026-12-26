@@ -60,7 +60,7 @@ public enum PlistEditor {
     public static func write(_ dict: [String: Any], to url: URL, scope: JobScope) throws -> URL? {
         if scope.isReadOnly { throw LDError.readOnly(url.lastPathComponent) }
         guard PropertyListSerialization.propertyList(dict, isValidFor: .xml) else {
-            throw LDError.invalid("The job contains values that can’t be stored in a plist.")
+            throw LDError.invalid(String(localized: "The job contains values that can’t be stored in a plist.", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale))
         }
         let data = try xml(dict)
         let label = (dict["Label"] as? String) ?? url.deletingPathExtension().lastPathComponent

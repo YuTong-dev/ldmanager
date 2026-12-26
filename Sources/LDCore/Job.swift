@@ -23,16 +23,16 @@ public enum JobStatus: String, Codable, Sendable, CaseIterable {
 
     public var title: String {
         switch self {
-        case .running: "Running"
-        case .stopping: "Stopping"
-        case .restarting: "Restarting soon"
-        case .idle: "Loaded, waiting"
-        case .failed: "Last run failed"
-        case .disabled: "Disabled"
-        case .blocked: "Off in Login Items"
-        case .notLoaded: "Not loaded"
-        case .invalid: "Invalid plist"
-        case .placeholder: "Empty placeholder"
+        case .running: String(localized: "Running", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .stopping: String(localized: "Stopping", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .restarting: String(localized: "Restarting soon", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .idle: String(localized: "Loaded, waiting", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .failed: String(localized: "Last run failed", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .disabled: String(localized: "Disabled", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .blocked: String(localized: "Off in Login Items", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .notLoaded: String(localized: "Not loaded", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .invalid: String(localized: "Invalid plist", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .placeholder: String(localized: "Empty placeholder", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
     }
 
@@ -182,22 +182,39 @@ public struct Job: Identifiable, @unchecked Sendable {
     public var resultSummary: String {
         switch status {
         case .invalid:
-            return definition.parseError != nil ? "Invalid plist" : "Invalid · no Label key"
-        case .placeholder: return "Empty placeholder"
-        case .stopping: return "Stopping…"
-        case .restarting: return "Restarting soon"
-        case .disabled: return "Disabled"
-        case .blocked: return background?.summary ?? "Off in Login Items"
-        case .notLoaded: return "Not loaded"
+            return definition.parseError != nil
+                ? String(localized: "Invalid plist", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+                : String(localized: "Invalid · no Label key", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .placeholder: return String(localized: "Empty placeholder", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .stopping: return String(localized: "Stopping…", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .restarting: return String(localized: "Restarting soon", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .disabled: return String(localized: "Disabled", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .blocked: return background?.summary ?? String(localized: "Off in Login Items", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        case .notLoaded: return String(localized: "Not loaded", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         default: break
         }
-        guard let e = lastExit else { return status == .running ? "Running" : "Not run yet" }
-        if e == 0 { return status == .running ? "Running" : "OK" }
+        guard let e = lastExit else {
+            return status == .running
+                ? String(localized: "Running", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+                : String(localized: "Not run yet", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        }
+        if e == 0 {
+            return status == .running
+                ? String(localized: "Running", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+                : String(localized: "OK", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        }
         let what = ExitCode.short(e)
-        if ExitCode.isPoliteStop(e) { return status == .running ? "Running" : "Stopped (\(what))" }
-        if status == .running { return "Previous: \(what)" }
+        if ExitCode.isPoliteStop(e) {
+            return status == .running
+                ? String(localized: "Running", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+                : String(localized: "Stopped (\(what))", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        }
+        if status == .running {
+            return String(localized: "Previous: \(what)", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
+        }
         if isRestartLooping, let r = runs {
-            return "\(what) · \(r.formatted()) restarts"
+            let count = r.formatted()
+            return String(localized: "\(what) · \(count) restarts", bundle: CoreLocalization.bundle, locale: CoreLocalization.locale)
         }
         return what
     }
